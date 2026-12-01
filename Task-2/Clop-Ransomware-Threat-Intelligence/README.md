@@ -9,6 +9,9 @@ The report covers campaign timelines, exploited vulnerabilities, MITRE ATT&CK ma
 ## Contents
 
 - `Clop_Threat_Intelligence_Report.pdf` — Final threat intelligence report
+- `lemurloot_study.yar` — YARA study rule
+- `moveit_sha256.txt` — Historical MOVEit campaign hashes
+- `historical_ips_defanged.txt` — Historical infrastructure indicators
 
 ## Sources
 
