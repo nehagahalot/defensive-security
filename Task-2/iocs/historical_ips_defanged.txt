@@ -1,0 +1,12 @@
+# Historical infrastructure indicators
+# Campaign: MOVEit Transfer
+# Source: CISA/FBI AA23-158A
+# These indicators are historical.
+# Verify current reputation before using in security controls.
+
+# MOVEit campaign
+# MOVEit campaign
+
+185[.]104[.]194[.]156
+146[.]0[.]77[.]141
+104[.]194[.]222[.]107
